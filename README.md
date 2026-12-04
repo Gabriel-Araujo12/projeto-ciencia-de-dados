@@ -1,9 +1,9 @@
 # Panorama e classificação das amostras de dados do MPOX no Brasil
 
-**Disciplina:** Ciências de Dados /
-**Semestre:** 2026.2  
-**Professor:** Andre Luis Fonseca Faustino /
-**Turma:** T02
+* **Disciplina:** Ciências de Dados
+* **Semestre:** 2026.2  
+* **Professor:** Andre Luis Fonseca Faustino
+* **Turma:** T02
 
 ## Integrantes do Grupo
 * Gabriel Araújo Ribeiro (20240022019)
@@ -43,7 +43,7 @@ python projeto.ipynb
 
   * `projeto.ipynb`: Código-fonte da aplicação.
   * `requirements.txt`: Lista de dependências do projeto.
-  * `sinresp.csv`: Pasta com as duas bases de dados, 2025 e 2026, usadas no projeto.
+  * `Datasets`: Pasta com as duas bases de dados, 2025 e 2026, usadas no projeto.
   * `README.md`: Documentação do projeto.
 
 ## Resultados e Demonstração
