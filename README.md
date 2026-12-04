@@ -21,7 +21,7 @@ Certifique-se de ter o **Python 3.x** instalado. Clone o repositório e instale 
 
 ```bash
 # Clone o repositório
-git clone [https://github.com/Gabriel-Araujo12/projeto-introducaoia.git](https://github.com/Gabriel-Araujo12/projeto-introducaoia.git)
+git clone [https://github.com/Gabriel-Araujo12/projeto-ciencia-de-dados.git](https://github.com/Gabriel-Araujo12/projeto-ciencia-de-dados.git)
 
 # Entre na pasta do projeto
 cd projeto-ciencia-de-dados
