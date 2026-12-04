@@ -1,8 +1,8 @@
 # Panorama e classificação das amostras de dados do MPOX no Brasil
 
-**Disciplina:** Ciências de Dados
+**Disciplina:** Ciências de Dados /
 **Semestre:** 2026.2  
-**Professor:** Andre Luis Fonseca Faustino
+**Professor:** Andre Luis Fonseca Faustino /
 **Turma:** T02
 
 ## Integrantes do Grupo
