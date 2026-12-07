@@ -11,6 +11,7 @@
 
 ## Descrição do Projeto
 <div align="justify">
+
  Neste projeto final, o grupo realizará um estudo de caso e seguirá a trilha B para uma tarefa de aprendizado supervisionado com as bases de dados, disponibilizadas no portal de dados abertos do SUS, de 2025 e 2026 a respeito da doença infecciosa MPOX no Brasil.
  
  Para o processo de classificação, tendo consciência da pequena quantidade de amostras válidas para o uso, usaremos as bases distintas para treinar em um ano e testar no outro. O modelo será criado usando Random Forest, com a inclusão de diversas bilbiotecas, como Pandas, Scikit-Learn, NumPy e Matplotlib.
