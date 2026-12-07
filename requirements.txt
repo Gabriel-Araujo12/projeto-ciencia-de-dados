@@ -1,8 +1,7 @@
+jupyter
 pandas
 numpy
-matplotlib.pyplot
-scikit-learn
+matplotlib
 seaborn
 scipy
-unicodedata
-re
+scikit-learn
