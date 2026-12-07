@@ -38,18 +38,25 @@ O usuário deve abrir o arquivo `notebooks/projeto.ipynb` e selecionar a opção
 
 ## Estrutura dos Arquivos
 
-  * `data`: Pasta com as duas bases de dados, 2025 e 2026, usadas no projeto.
-  * `figures`: Pasta com as figuras usadas durante a apresentação.
-  * `notebooks`: Pasta com o notebook do projeto.
-  * `slides`: Pasta com os slides da apresentação final.
+  * `data/`: Pasta com as duas bases de dados, 2025 e 2026, usadas no projeto.
+  * `figures/`: Pasta com as figuras usadas durante a apresentação.
+  * `notebooks/`: Pasta com o notebook do projeto.
+  * `slides/`: Pasta com os slides da apresentação final.
   * `requirements.txt`: Lista de dependências do projeto.
   * `README.md`: Documentação do projeto.
 
 ## Resultados e Demonstração
+Abaixo, um exemplo do relatório gerado contendo as métricas de acurácia, precisão, recall e F1-score:
 
-<img width="742" height="248" alt="relatorio_classificacao" src="https://github.com/user-attachments/assets/80822ad2-ec06-4885-82e4-a2265653a613" />
+<div align="center">
+ <img width="742" height="248" alt="relatorio_classificacao" src="https://github.com/user-attachments/assets/80822ad2-ec06-4885-82e4-a2265653a613" />
+</div>
 
-<img width="515" height="432" alt="matriz_confusao" src="https://github.com/user-attachments/assets/e87c294a-9144-419c-9201-388f1cebfaec" />
+Também adicionamos uma matriz de confusão, para ver todos os acertos e erros do modelo:
+
+<div align="center">
+ <img width="515" height="432" alt="matriz_confusao" src="https://github.com/user-attachments/assets/e87c294a-9144-419c-9201-388f1cebfaec" />
+</div>
 
 ## Referências
 
