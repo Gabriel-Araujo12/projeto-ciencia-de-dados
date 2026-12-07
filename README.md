@@ -10,11 +10,13 @@
 * Bruno Araújo da Mata (20240023188)
 
 ## Descrição do Projeto
-Neste projeto final, o grupo realizará um estudo de caso e seguirá a trilha B para uma tarefa de aprendizado supervisionado com as bases de dados, disponibilizadas no portal de dados abertos do SUS, de 2025 e 2026 a respeito da doença infecciosa MPOX no Brasil.
-
-Para o processo de classificação, tendo consciência da pequena quantidade de amostras válidas para o uso, usaremos as bases distintas para treinar em um ano e testar no outro. O modelo será criado usando Random Forest, com a inclusão de diversas bilbiotecas, como Pandas, Scikit-Learn, NumPy e Matplotlib.
-
-A pergunta que guiou o projeto foi "Quais características do paciente e dos sintomas diferenciam os casos de positivo ou negativo para Mpox?", e a partir dela, tentamos criar um modelo capaz de fazer a predição do resultado do exame laboratorial de um paciente, a fim de identificar se ele testará positivo ou negativo para a doença.
+<div align="justify">
+ Neste projeto final, o grupo realizará um estudo de caso e seguirá a trilha B para uma tarefa de aprendizado supervisionado com as bases de dados, disponibilizadas no portal de dados abertos do SUS, de 2025 e 2026 a respeito da doença infecciosa MPOX no Brasil.
+ 
+ Para o processo de classificação, tendo consciência da pequena quantidade de amostras válidas para o uso, usaremos as bases distintas para treinar em um ano e testar no outro. O modelo será criado usando Random Forest, com a inclusão de diversas bilbiotecas, como Pandas, Scikit-Learn, NumPy e Matplotlib.
+ 
+ A pergunta que guiou o projeto foi "Quais características do paciente e dos sintomas diferenciam os casos de positivo ou negativo para Mpox?", e a partir dela, tentamos criar um modelo capaz de fazer a predição do resultado do exame laboratorial de um paciente, a fim de identificar se ele testará positivo ou negativo para a doença.
+</div>
 
 ## Guia de Instalação e Execução
 
